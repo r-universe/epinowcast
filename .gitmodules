@@ -6,13 +6,13 @@
 	path = baselinenowcast
 	url = https://github.com/epinowcast/baselinenowcast
 	branch = v0.2.2
-[submodule "chronodist"]
-	path = chronodist
-	url = https://github.com/epinowcast/chronodist
 [submodule "epidist"]
 	path = epidist
 	url = https://github.com/epinowcast/epidist
 	branch = v0.5.0
+[submodule "epidisttree"]
+	path = epidisttree
+	url = https://github.com/epinowcast/epidisttree
 [submodule "epinowcast"]
 	path = epinowcast
 	url = https://github.com/epinowcast/epinowcast
